@@ -1,0 +1,7 @@
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\bin\Debug\Qual o maior número.exe.config
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\bin\Debug\Qual o maior número.exe
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\bin\Debug\Qual o maior número.pdb
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\obj\Debug\Qual o maior número.csproj.AssemblyReference.cache
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\obj\Debug\Qual o maior número.csproj.CoreCompileInputs.cache
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\obj\Debug\Qual o maior número.exe
+U:\PA- 1\Aula 29_09_25\projeto maior número\Qual o maior número\Qual o maior número\obj\Debug\Qual o maior número.pdb

@@ -1,0 +1,10 @@
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\bin\Debug\Projeto Soma Interface.exe.config
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\bin\Debug\Projeto Soma Interface.exe
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\bin\Debug\Projeto Soma Interface.pdb
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto Soma Interface.csproj.AssemblyReference.cache
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto_Soma_Interface.Form1.resources
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto_Soma_Interface.Properties.Resources.resources
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto Soma Interface.csproj.GenerateResource.cache
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto Soma Interface.csproj.CoreCompileInputs.cache
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto Soma Interface.exe
+U:\PA- 1\Aula 29_09_25\Projeto Soma Interface\obj\Debug\Projeto Soma Interface.pdb

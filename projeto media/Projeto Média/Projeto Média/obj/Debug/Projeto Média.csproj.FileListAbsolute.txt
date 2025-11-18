@@ -1,0 +1,14 @@
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\bin\Debug\Projeto Média.exe.config
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\bin\Debug\Projeto Média.exe
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\bin\Debug\Projeto Média.pdb
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\obj\Debug\Projeto Média.csproj.AssemblyReference.cache
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\obj\Debug\Projeto Média.csproj.CoreCompileInputs.cache
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\obj\Debug\Projeto Média.exe
+U:\PA- 1\Aula 29_09_25\Projeto Média\Projeto Média\obj\Debug\Projeto Média.pdb
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\bin\Debug\Projeto Média.exe.config
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\bin\Debug\Projeto Média.exe
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\bin\Debug\Projeto Média.pdb
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\obj\Debug\Projeto Média.csproj.AssemblyReference.cache
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\obj\Debug\Projeto Média.csproj.CoreCompileInputs.cache
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\obj\Debug\Projeto Média.exe
+U:\PA- 1\Aula 29_09_25\projeto media\Projeto Média\Projeto Média\obj\Debug\Projeto Média.pdb
